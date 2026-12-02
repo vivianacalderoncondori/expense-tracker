@@ -11,3 +11,4 @@ export class UnknownCategoryError extends DomainError {}
 export class InvalidDateError extends DomainError {}
 export class FutureDateError extends DomainError {}
 export class InvalidBudgetError extends DomainError {}
+export class InvalidMonthError extends DomainError {}

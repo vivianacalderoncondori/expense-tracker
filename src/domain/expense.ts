@@ -63,4 +63,14 @@ export class Expense {
       props.description,
     );
   }
+
+  static restore(props: ExpenseProps): Expense {
+    return new Expense(
+      props.id,
+      props.amount,
+      props.category as Category,
+      props.date,
+      props.description,
+    );
+  }
 }
